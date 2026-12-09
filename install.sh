@@ -5,7 +5,7 @@ sudo cp -r cascadia-code /usr/share/fonts/
 
 sudo fc-cache -fv
 
-sudo apt install i3 rofi compton feh mate-terminal
+sudo apt install i3 rofi compton feh mate-terminal  xfce4-screenshoter
 
 cp ./i3* ~/.config -r
 
