@@ -192,7 +192,7 @@ bar {
        #tray_output primary
        status_command i3status    --transparency
        status_command i3status   --config ~/.config/i3status/config
-       status_command /home/a/.config/i3/netspeed.sh
+       status_command ~/.config/i3/netspeed.sh
        font pango:monaco nerd  8
 
 colors {
